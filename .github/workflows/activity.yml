@@ -1,0 +1,26 @@
+name: GitHub aktivitesi
+on:
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.event.repository.name == github.repository_owner && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - run: python3 scripts/activity.py
+      - name: Değişen grafiği kaydet
+        run: |
+          git add -- assets/activity.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "GitHub aktivitesini güncelle"
+            git push origin HEAD:main
+          fi
