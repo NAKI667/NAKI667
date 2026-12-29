@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="86" viewBox="0 0 760 86">
-<title>GitHub · 28 gün / days · 17 katkı / contributions</title>
+<title>GitHub · 28 gün / days · 18 katkı / contributions</title>
 <defs><linearGradient id="violet" x2="0" y2="1"><stop stop-color="#79f9e4"/><stop offset=".6" stop-color="#a99aff"/><stop offset="1" stop-color="#8854fc"/></linearGradient></defs>
 <rect width="760" height="86" rx="16" fill="#101019"/>
 <g font-family="Arial, sans-serif" text-anchor="middle" fill="#f5f4ff">
-<text x="58" y="43" font-weight="700" font-size="32">17</text>
+<text x="58" y="43" font-weight="700" font-size="32">18</text>
 <text x="58" y="63" font-size="11" letter-spacing="1.6" fill="#bdb3ea">GITHUB</text></g>
 <path stroke="#353047" d="M114 17v52"/>
 <rect x="138" y="62" width="14" height="5" rx="3" fill="#39354e"/>
@@ -31,7 +31,7 @@
 <rect x="621" y="62" width="14" height="5" rx="3" fill="#39354e"/>
 <rect x="642" y="62" width="14" height="5" rx="3" fill="#39354e"/>
 <rect x="663" y="62" width="14" height="5" rx="3" fill="#39354e"/>
-<rect x="684" y="62" width="14" height="5" rx="3" fill="#39354e"/>
-<rect x="705" y="29" width="14" height="38" rx="3" fill="url(#violet)"/>
-<rect x="726" y="17" width="14" height="50" rx="3" fill="url(#violet)"/>
+<rect x="684" y="32" width="14" height="35" rx="3" fill="url(#violet)"/>
+<rect x="705" y="17" width="14" height="50" rx="3" fill="url(#violet)"/>
+<rect x="726" y="62" width="14" height="5" rx="3" fill="#39354e"/>
 </svg>
